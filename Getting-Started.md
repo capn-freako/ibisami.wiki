@@ -16,21 +16,30 @@ Following are the specific instructions for setting up your environment to build
 
 ## Windows 64-bit w/ Cygwin
 
+1. **Install Microsoft's _Visual C++ 2013 Express_.** (https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx)  
+**Note: You'll save yourself some work, later, by accepting the default installation location.**
+
 1. **Install _Cygwin_**. (https://cygwin.com/install.html)  
 In order to provide a single, OS-agnostic makefile, and because *GNU make* offers some very powerful features, which other make implementations lack, I made the decision to require that Windows users install Cygwin, in order to provide access to the GNU make command.  
 **Note: When installing Cygwin, you'll need to explicitly request inclusion of the *binutils* package, as it is not included by default and is where GNU make lives.**
 
-2. **Install _Boost_**. (http://www.boost.org)  
+1. **Install _Boost_**. (http://www.boost.org)  
 In order to write a completely generic and reusable parser for the AMI parameter tree, we need something called _polymorphic recursion_. To my knowledge, this cannot be had using native C++, even with the C++11 flavor. So, I used the Boost libraries to provide it.  
 **Note: You do NOT need to compile any portion of Boost. My use of Boost in ibisami is "headers-only".**
 
-3. **Download and unpack _ibisami_.** (https://github.com/capn-freako/ibisami)  
+1. **Download and unpack _ibisami_.** (https://github.com/capn-freako/ibisami)  
 You can unpack the ibisami package anywhere you like. (You'll define an environment variable, in the next step, which takes care of locating it at build time.) However, you should give it its own directory to live in.
 
-4. **Define the following environment variables:**  
+1. **Define the following environment variables:**  
   * BOOST_ROOT
   * IBISAMI_ROOT_DOS
 
-5. **Launch Cygwin and move into the directory in which you unpacked _ibisami_**
+1. **Launch Cygwin and do the following:**  
+  1. Move into the directory in which you unpacked _ibisami_.
+  1. Execute the command: _make_.
+  1. Move into the _example_ directory.
+  1. Execute the command: _make_.  
+
+If all went well (i.e. - both make commands completed without error), you should find a new *.DLL file in your current directory. Congratulations! You have just built the ibisami example Tx model. You might consider posting a message to ibis-macro@freelists.org announcing your success.
 
 ## Linux 64-bit
