@@ -24,8 +24,13 @@ In order to provide a single, OS-agnostic makefile, and because *GNU make* offer
 In order to write a completely generic and reusable parser for the AMI parameter tree, we need something called _polymorphic recursion_. To my knowledge, this cannot be had using native C++, even with the C++11 flavor. So, I used the Boost libraries to provide it.  
 **Note: You do NOT need to compile any portion of Boost. My use of Boost in ibisami is "headers-only".**
 
-3. **Download and unpack _ibisami_.** ()  
+3. **Download and unpack _ibisami_.** (https://github.com/capn-freako/ibisami)  
+You can unpack the ibisami package anywhere you like. (You'll define an environment variable, in the next step, which takes care of locating it at build time.) However, you should give it its own directory to live in.
 
+4. **Define the following environment variables:**  
+* BOOST_ROOT
+* IBISAMI_ROOT_DOS
+
+5. **Launch Cygwin and move into the directory in which you unpacked _ibisami_**
 
 ## Linux 64-bit
-
