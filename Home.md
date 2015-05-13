@@ -9,4 +9,4 @@ David Banas <capn.freako@gmail.com>
 
 ## Wiki Contents
 
-* Getting Started
+* [Getting Started](https://github.com/capn-freako/ibisami/wiki/Getting-Started)
