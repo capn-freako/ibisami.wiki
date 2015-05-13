@@ -28,8 +28,8 @@ In order to write a completely generic and reusable parser for the AMI parameter
 You can unpack the ibisami package anywhere you like. (You'll define an environment variable, in the next step, which takes care of locating it at build time.) However, you should give it its own directory to live in.
 
 4. **Define the following environment variables:**  
-* BOOST_ROOT
-* IBISAMI_ROOT_DOS
+  * BOOST_ROOT
+  * IBISAMI_ROOT_DOS
 
 5. **Launch Cygwin and move into the directory in which you unpacked _ibisami_**
 
