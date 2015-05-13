@@ -31,8 +31,19 @@ In order to write a completely generic and reusable parser for the AMI parameter
 You can unpack the ibisami package anywhere you like. (You'll define an environment variable, in the next step, which takes care of locating it at build time.) However, you should give it its own directory to live in.
 
 1. **Define the following environment variables:**  
-  * BOOST_ROOT
-  * IBISAMI_ROOT_DOS
+  * BOOST_ROOT - the root directory of your Boost installation, in DOS form.
+  * BOOST_ROOT_CYGWIN - the root directory of your Boost installation, in Cygwin form.
+  * IBISAMI_ROOT - the root directory of your ibisami installation, in Cygwin form.
+  * IBISAMI_ROOT_DOS - the root directory of your ibisami installation, in DOS form.  
+
+  As an aid, here are my own definitions for these:  
+  ```
+  BOOST_ROOT = C:\Users\dbanas\lib\boost\boost_1_58_0
+  BOOST_ROOT_CYGWIN = /cygdrive/c/Users/dbanas/lib/boost/boost_1_58_0
+  IBISAMI_ROOT = /cygdrive/c/Users/dbanas/Documents/GitHub/ibisami
+  IBISAMI_ROOT_DOS = C:\Users\dbanas\Documents\GitHub\ibisami
+  ```
+**Note: The flip in convention, above (i.e. - suffixed for Cygwin vs. suffixed for DOS) is nothing more than an unfortunate historical legacy.**
 
 1. **Launch Cygwin and do the following:**  
   1. Move into the directory in which you unpacked _ibisami_.
