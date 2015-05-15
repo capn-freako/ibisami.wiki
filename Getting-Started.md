@@ -35,13 +35,16 @@ You can unpack the ibisami package anywhere you like. (You'll define an environm
   * BOOST_ROOT_CYGWIN - the root directory of your Boost installation, in Cygwin form.
   * IBISAMI_ROOT - the root directory of your ibisami installation, in Cygwin form.
   * IBISAMI_ROOT_DOS - the root directory of your ibisami installation, in DOS form.  
-
+  * MSVC_BASE - the base directory of your MSVC++ installation, in Cygwin form.
+  * MSVC_BASE_DOS - the root directory of your MSVC++ installation, in DOS form.  
   As an aid, here are my own definitions for these:  
   ```
   BOOST_ROOT = C:\Users\dbanas\lib\boost\boost_1_58_0
   BOOST_ROOT_CYGWIN = /cygdrive/c/Users/dbanas/lib/boost/boost_1_58_0
   IBISAMI_ROOT = /cygdrive/c/Users/dbanas/Documents/GitHub/ibisami
   IBISAMI_ROOT_DOS = C:\Users\dbanas\Documents\GitHub\ibisami
+  MSVC_BASE = /cygdrive/c/Program Files (x86)/Microsoft Visual Studio 11.0/VC
+  MSVC_BASE_DOS = C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC
   ```
 **Note: The flip in convention, above (i.e. - suffixed for Cygwin vs. suffixed for DOS) is nothing more than an unfortunate historical legacy.**
 
