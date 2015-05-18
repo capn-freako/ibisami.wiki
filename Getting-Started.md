@@ -3,14 +3,14 @@ Building an IBIS-AMI model using the _ibisami_ package is, currently, supported 
 1. Windows 64-bit w/ Cygwin
 1. Linux 64-bit
 
-The intent is that the same makefile be capable of building all four possible targets (i.e. - 32/64-bit Win/Lin), by detecting the setting of the _OS_ environment variable and acting accordingly. However, to date this scheme has NOT been completely tested. The table, below, will be kept updated with the current state of affairs, in this regard:
+The intent is that the same makefile be capable of building all four possible targets (i.e. - 32/64-bit Win/Lin), by detecting the setting of the _OS_ environment variable and acting accordingly. The table, below, will be kept updated with the current state of affairs, in this regard:
 
 ## Current _GNUmakefile_ Testing Status
 
 | OS      | 32-bit | 64-bit |
 | :------ | :----: | :----: |
-| Windows |   Yes  |   No   |
-| Linux   |   No   |   No   |
+| Windows |   Yes  |   Yes  |
+| Linux   |   Yes  |   Yes  |
 
 Following are the specific instructions for setting up your environment to build the example Tx model included in the ibisami package, for the first time.
 
@@ -57,3 +57,49 @@ You can unpack the ibisami package anywhere you like. (You'll define an environm
 If all went well (i.e. - both make commands completed without error), you should find a new *.DLL file in your current directory. Congratulations! You have just built the ibisami example Tx model. You might consider posting a message to ibis-macro@freelists.org announcing your success.
 
 ## Linux 64-bit
+
+The instructions for a Linux build are largely the same as for Windows. Obviously, the "MSVC..." and "..._DOS" versions of the environment variables are unnecessary. Here are some (hopefully) helpful excerpts from my own Bash command history, in getting my own Linux build up and running:
+
+  - sudo apt-get install g++ g++-multilib gcc gcc-multilib
+  - sudo apt-get install libboost-all-dev
+  - IBISAMI_ROOT=/home/dbanas/prj/ibisami
+  - BOOST_ROOT=/usr/include/boost
+
+The exports and dependencies appear to be what they ought to:
+
+```
+dbanas@sammy:~/prj/ibisami/example$ nm -gD example_tx_x86.so | grep ' T '
+00005d7c T AMI_Close
+00005a0b T AMI_Init
+
+dbanas@sammy:~/prj/ibisami/example$ nm -gD example_tx_x86_amd64.so | grep ' T '
+000000000000e2ae T AMI_Close
+000000000000dea5 T AMI_Init
+
+dbanas@sammy:~/prj/ibisami/example$ ldd example_tx_x86_amd64.so 
+	linux-vdso.so.1 =>  (0x00007fff9a1fc000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007feca46e2000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007feca4da4000)
+
+dbanas@sammy:~/prj/ibisami/example$ ldd example_tx_x86.so 
+	linux-gate.so.1 =>  (0xf7701000)
+	libc.so.6 => /lib32/libc.so.6 (0xf7465000)
+	/lib/ld-linux.so.2 (0xf7704000)
+```
+
+And some very preliminary testing seems to indicate that the model is and is doing what it should be:
+
+```
+dbanas@sammy:~/prj/ibisami/example$ file example_tx_x86.so  
+example_tx_x86.so: ELF 32-bit LSB  shared object, Intel 80386, version 1 (GNU/Linux), dynamically linked, 
+BuildID[sha1]=b9ad434844856b6f592b93eebfb15d61d019a719, stripped
+
+dbanas@sammy:~/prj/ibisami/example$ file example_tx_x86_amd64.so 
+example_tx_x86_amd64.so: ELF 64-bit LSB  shared object, x86-64, version 1 (GNU/Linux), dynamically linked, 
+BuildID[sha1]=c301d122296821c93a75b73dd3819923cf794f0e, stripped
+
+dbanas@sammy:~/prj/ibisami/example$ ./test.py 
+Model returned message: Hello, World!
+Model returned parameters: (example_tx (tap_units 27) (taps[0] 0) (taps[1] 27) (taps[2] 0) (taps[3] 0) 
+(tap_weights_[0] -0) (tap_weights_[1] 1.269) (tap_weights_[2] -0) (tap_weights_[3] -0)
+```
