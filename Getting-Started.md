@@ -58,7 +58,7 @@ If all went well (i.e. - both make commands completed without error), you should
 
 ## Linux 64-bit
 
-The instructions for a Linux build are largely the same as for Windows. Obviously, the "MSVC..." and "..._DOS" versions of the environment variables are unnecessary. Here are some (hopefully) helpful excerpts from my own Bash command history, in getting my own Linux build up and running:
+The instructions for a Linux build are largely the same as for Windows. Obviously, steps 1 and 2, as well as the "MSVC..." and "..._DOS" versions of the environment variables, are unnecessary. Here are some (hopefully) helpful excerpts from my own Bash command history, in getting my own Linux build up and running:
 
   - sudo apt-get install g++ g++-multilib gcc gcc-multilib
   - sudo apt-get install libboost-all-dev
