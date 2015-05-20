@@ -104,3 +104,9 @@ Model returned message: Hello, World!
 Model returned parameters: (example_tx (tap_units 27) (taps[0] 0) (taps[1] 27) (taps[2] 0) (taps[3] 0) 
 (tap_weights_[0] -0) (tap_weights_[1] 1.269) (tap_weights_[2] -0) (tap_weights_[3] -0)
 ```
+
+## MacOS X
+
+No additional steps, relative to Linux.  
+Note, however, that I couldn't get the symbol table of the final \*.so completely stripped.  
+**If anyone knows how to do this on MacOS X, please, contact me. Thanks!**
