@@ -1,9 +1,10 @@
-Building an IBIS-AMI model using the _ibisami_ package is, currently, supported in two environments:
+Building an IBIS-AMI model using the _ibisami_ package is, currently, supported in three environments:
 
 1. Windows 64-bit w/ Cygwin
 1. Linux 64-bit
+1. MacOS X
 
-The intent is that the same makefile be capable of building all four possible targets (i.e. - 32/64-bit Win/Lin), by detecting the setting of the _OS_ environment variable and acting accordingly. The table, below, will be kept updated with the current state of affairs, in this regard:
+The intent is that the same makefile be capable of building all six possible targets (i.e. - 32/64-bit Win/Lin/Mac), by detecting the setting of the _OS_ environment variable, as well as the result of the _uname_ command, if appropriate, and acting accordingly. The table, below, will be kept updated with the current state of affairs, in this regard:
 
 ## Current _GNUmakefile_ Testing Status
 
@@ -22,7 +23,7 @@ Following are the specific instructions for setting up your environment to build
 
 1. **Install _Cygwin_**. (https://cygwin.com/install.html)  
 In order to provide a single, OS-agnostic makefile, and because *GNU make* offers some very powerful features, which other make implementations lack, I made the decision to require that Windows users install Cygwin, in order to provide access to the GNU make command.  
-**Note: When installing Cygwin, you'll need to explicitly request inclusion of the *binutils* package, as it is not included by default and is where GNU make lives.**
+**Note: When installing Cygwin, you'll need to explicitly request inclusion of the *make* package, as it is not included by default and is where GNU make lives. You can just type 'make' in the search bar; then, use the one in the 'Devel' group.**
 
 1. **Install _Boost_**. (http://www.boost.org)  
 In order to write a completely generic and reusable parser for the AMI parameter tree, we need something called _polymorphic recursion_. To my knowledge, this cannot be had using native C++, even with the C++11 flavor. So, I used the Boost libraries to provide it.  
