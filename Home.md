@@ -10,3 +10,4 @@ David Banas <capn.freako@gmail.com>
 ## Wiki Contents
 
 * [Getting Started](https://github.com/capn-freako/ibisami/wiki/Getting-Started)
+* [Developer Help](https://github.com/capn-freako/ibisami/wiki/Developer-Help)
