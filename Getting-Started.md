@@ -11,6 +11,7 @@ The intent is that the same makefile be capable of building all four possible ta
 | :------ | :----: | :----: |
 | Windows |   Yes  |   Yes  |
 | Linux   |   Yes  |   Yes  |
+| MacOS X |   Yes  |   Yes  |
 
 Following are the specific instructions for setting up your environment to build the example Tx model included in the ibisami package, for the first time.
 
