@@ -4,9 +4,9 @@ As of release _v0.9_, you have the option of continuing to edit the example devi
 
 ## Using the Model Configurator
 
-All you need to do, in order to get the new model configurator inserted into your model build flow, is edit and save the _example/example_tx_config.py_ file. The _make_ process will then detect that the _example/example_tx.cpp_ file needs to be remade, and will run the configurator to accomplish this. The configurator uses the data in the _example/example_tx_config.py_ file to customize the _example/example_tx.cpp.em_ file, producing the _example/example_tx.cpp_ file as its final output.
+All you need to do, in order to get the new model configurator inserted into your model build flow, is edit and save either the _example/example_tx_config.py_ file, or the _example/example_tx.cpp.em_ file. The _make_ process will then detect that the _example/example_tx.cpp_ file needs to be remade, and will run the configurator to accomplish this. The configurator uses the data in the _example/example_tx_config.py_ file to customize the _example/example_tx.cpp.em_ file, producing the _example/example_tx.cpp_ file as its final output.
 
-If you _don't_ wish to use the new model configurator, simply edit the *.cpp file manually, as usual. As long as you don't touch the *.py file, it won't be inserted into your build flow.
+If you _don't_ wish to use the new model configurator, simply edit the *.cpp file manually, as usual. As long as you don't touch the *.py or *.em files, it won't be inserted into your build flow.
 
 ## Customizing the New Common Configuration Data Source for Your Model
 
