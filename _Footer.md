@@ -1,1 +1,1 @@
-_ibisami_ v0.8 by David Banas
+_ibisami_ by David Banas
