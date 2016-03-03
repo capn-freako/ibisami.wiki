@@ -11,3 +11,4 @@ David Banas <capn.freako@gmail.com>
 
 * [Getting Started](https://github.com/capn-freako/ibisami/wiki/Getting-Started)
 * [Developer Help](https://github.com/capn-freako/ibisami/wiki/Developer-Help)
+* [Using the New Model Configurator](https://github.com/capn-freako/ibisami/wiki/Using-the-New-Model-Configurator)
