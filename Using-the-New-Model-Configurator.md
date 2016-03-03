@@ -1,6 +1,6 @@
 ## Introduction
 
-As of release _v0.9_, you have the option of continuing to edit the example device specific C++ source files by hand, in order to configure them for your particular device, or using the new _model configurator_. You will need to have **Python**, as well as the _PyIBIS-AMI_ package, installed on your system, in order to use the new model configurator. The new model configurator makes it easy to keep the *.AMI files consistent with the DLL/SOs, by deriving both from a common configuration data source. For an example of the new common configuration data source format, see the new _example/example_tx_config.py_ file.
+As of release _v0.9_, you have the option of continuing to edit the example device specific C++ source files by hand, in order to configure them for your particular device, or using the new _model configurator_. You will need to have **Python**, as well as the _PyIBIS-AMI_ package, installed on your system, in order to use the new model configurator. The new model configurator makes it easy to keep the *.AMI files consistent with the DLL/SOs, by deriving both from a common configuration data source. For an example of the new common configuration data source format, see the new [_example/example_tx_config.py_ file](https://github.com/capn-freako/ibisami/blob/master/example/example_tx_config.py).
 
 ## Using the Model Configurator
 
