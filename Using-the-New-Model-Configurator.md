@@ -15,4 +15,4 @@ The _example/example_tx_config.py_ file is standard Python code. With the except
 - _reserved_, which contains those parameters destined for the _Reserved_Parameters_ section of the AMI file, and
 - _model_, which contains those parameters destined for the _Model_Specific_ section.
 
-Parameters from either may be used to customize the device specific C++ source file, as per your particular needs. (See the _example/example_tx.cpp.em_ file, as an example.)
+Parameters from either may be used to customize the device specific C++ source file, as per your particular needs. (See the [_example/example_tx.cpp.em_ file](https://github.com/capn-freako/ibisami/blob/master/example/example_tx.cpp.em), as an example. It uses the [EmPy](http://www.alcyone.com/software/empy/) templating system, which allows embedding Python code into an otherwise literate file, using "@()" and "@{}".)
