@@ -50,6 +50,9 @@ You can unpack the ibisami package anywhere you like. (You'll define an environm
   ```
 **Note: The flip in convention, above (i.e. - suffixed for Cygwin vs. suffixed for DOS) is nothing more than an unfortunate historical legacy.**
 
+**Note:** The folder assigned to the `MSVC_BASE` and `MSVC_BASE_DOS` environment variables, above, should be the one containing the `vcvarsall.bat` file.
+If, when you attempt the steps below, you get a strange error telling you that `'C:\Program'` is not a recognized command, you probably have these variables defined incorrectly.
+
 1. **Launch Cygwin and do the following:**  
   1. Move into the directory in which you unpacked _ibisami_.
   1. Execute the command: _make_.
