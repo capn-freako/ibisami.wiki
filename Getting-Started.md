@@ -18,7 +18,7 @@ Following are the specific instructions for setting up your environment to build
 
 ## Windows 64-bit w/ Cygwin
 
-1. **Install Microsoft's _Visual C++ 2013 Express_.** (https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx)  
+1. **Download and install Microsoft's _Visual Studio 2019 - Community Edition_ (free).** (https://visualstudio.microsoft.com/downloads/)  
 **Note: You'll save yourself some work, later, by accepting the default installation location.**
 
 1. **Install _Cygwin_**. (https://cygwin.com/install.html)  
