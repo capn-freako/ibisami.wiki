@@ -27,7 +27,8 @@ Following are the specific instructions for setting up your environment to build
 Then execute the command: `exit`.
 
 1. **Download and install Microsoft's [Visual Studio 2019 - Community Edition](https://visualstudio.microsoft.com/downloads/) (free).**  
-**Note:** You'll save yourself some work, later, by accepting the default installation location.
+**Note:** You'll save yourself some work, later, by accepting the default installation location.  
+**Note:** You must explicitly request that the _C++ Tools_ package be installed!
 
 1. **Install [Boost](http://www.boost.org).**  
 In order to write a completely generic and reusable parser for the AMI parameter tree, we need something called _polymorphic recursion_. To my knowledge, this cannot be had using native C++, even with the C++11 flavor. So, I used the Boost libraries to provide it.  
@@ -46,12 +47,13 @@ However, you should give it its own directory to live in.
   * MSVC_BASE - the base directory of your MSVC++ installation, in Cygwin form.
   * MSVC_BASE_DOS - the base directory of your MSVC++ installation, in DOS form.  
   As an aid, here are my own definitions for these:  
+(**Note:** The following are _just examples_. Don't use them verbatim; edit them to reflect your system.)  
   ```
   BOOST_ROOT = C:\Users\dbanas\lib\boost\boost_1_58_0
-  BOOST_ROOT_CYGWIN = /cygdrive/c/Users/dbanas/lib/boost/boost_1_58_0
-  IBISAMI_ROOT = /cygdrive/c/Users/dbanas/Documents/GitHub/ibisami
+  BOOST_ROOT_CYGWIN = /c/Users/dbanas/lib/boost/boost_1_58_0
+  IBISAMI_ROOT = /c/Users/dbanas/Documents/GitHub/ibisami
   IBISAMI_ROOT_DOS = C:\Users\dbanas\Documents\GitHub\ibisami
-  MSVC_BASE = /cygdrive/c/Program Files (x86)/Microsoft Visual Studio 11.0/VC
+  MSVC_BASE = /c/Program Files (x86)/Microsoft Visual Studio 11.0/VC
   MSVC_BASE_DOS = C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC
   ```
 **Note:** The flip in convention, above (i.e. - suffixed for Cygwin vs. suffixed for DOS) is nothing more than an unfortunate historical legacy.
