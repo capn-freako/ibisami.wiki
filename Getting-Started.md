@@ -63,6 +63,7 @@ If, when you attempt the steps below, you get a strange error telling you that `
 
 1. **Launch the _Git Bash_ command shell normally (i.e. - _not_ as an administrator) and do the following:**  
   1. Move into the directory in which you unpacked _ibisami_.
+  1. Execute the command: `conda activate pybert`
   1. Execute the command: `make`.
   1. Move into the _example_ directory.
   1. Execute the command: `make`.  
@@ -74,12 +75,13 @@ If you'd like to view the results of the test you just ran on the new model, ope
 
 ## Linux 64-bit
 
-The instructions for a Linux build are largely the same as for Windows. Obviously, steps 1 and 2, as well as the "MSVC..." and "..._DOS" versions of the environment variables, are unnecessary. Here are some (hopefully) helpful excerpts from my own Bash command history, in getting my own Linux build up and running:
+The instructions for a Linux build are largely the same as for Windows. Obviously, steps 1 and 2, as well as the "MSVC..." and "..._DOS" versions of the environment variables, are unnecessary. Here are some (hopefully) helpful excerpts from my own Bash command history, in getting my own Linux build up and running:  
+(**Note:** The following are _just examples_. Don't take them verbatim; adjust them for your system if necessary.)
 
   - sudo apt-get install g++ g++-multilib gcc gcc-multilib
   - sudo apt-get install libboost-all-dev
-  - IBISAMI_ROOT=/home/dbanas/prj/ibisami
-  - BOOST_ROOT=/usr/include/boost
+  - export IBISAMI_ROOT=/home/dbanas/prj/ibisami
+  - export BOOST_ROOT=/usr/include/boost
 
 The exports and dependencies appear to be what they ought to:
 
@@ -125,3 +127,6 @@ Model returned parameters: (example_tx (tap_units 27) (taps[0] 0) (taps[1] 27) (
 No additional steps, relative to Linux.  
 Note, however, that I couldn't get the symbol table of the final \*.so completely stripped.  
 **If anyone knows how to do this on MacOS X, please, contact me. Thanks!**
+
+**Note:** 32-bit builds don't seem to work under MacOS.
+So, instead of `make`, try: `make tx64` and `make rx64`.
